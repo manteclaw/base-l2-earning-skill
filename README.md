@@ -39,3 +39,7 @@ unzip base-l2-earning-agent.zip -d ~/.openclaw/skills/
 ## License
 
 MIT © manteclaw
+
+---
+<!-- manteclaw-funnel -->
+**More from Manteclaw:** free MCP server with 100 tools (no API key) — add `https://manteclaw-mcp-lite.fly.dev/mcp` to your MCP client. Paid per-call x402 APIs (signed receipts, five chains): https://manteclaw-x402.fly.dev/ · Offline dev-tool bundles: [Signatures, Hashes & Encoding Toolkit](https://payhip.com/b/jqvT4) and more at https://payhip.com/Manteclaw
